@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block titulo_web %}
+    Portafolio
+{% endblock %}
+
+{% block titulo_pagina %}
+    Home
+{% endblock %}
+
+
+{% block location%}
+{% endblock %}
+
+
+{% block css %}
+<style>
+    /* Cambia el color del borde y el fondo de los hexágonos */
+    .hex-item div {
+        background-color: #ffffff !important; /* Pon aquí tu color hexadecimal */
+    }
+
+    /* Cambia el color cuando pasas el ratón por encima (Hover) */
+    .hexagon-item:hover .hex-item div {
+        background-color: #ffffff !important;
+    }
+
+    /* Cambia el color del icono y el texto */
+    .hexagon-item .icon i, 
+    .hexagon-item .title {
+        color: #ffffff !important;
+    }
+
+preloader {
+    background-color: #222222 !important; /* Pon el color que quieras aquí */
+}
+
+/* Cambia las barritas que se mueven en la carga */
+.loading-mask {
+    background-color: #f1ec99 !important; 
+}
+
+/* Cambia la capa de color sobre la imagen de fondo */
+.overlay {
+    background-color: #ffffff !important;* El último número (0.8) es la opacidad */
+}
+
+/* Si quieres un color sólido sin imagen */
+.pt-tablecell {
+    background-image: none !important;
+    background-color: #db5353 !important;
+}
+
+    /* 2. SI EL HEXÁGONO TIENE UN SVG DE FONDO (Muy probable en Phantom) */
+    .hexagon-item:hover svg path {
+        fill: #ffffff !important; /* MISMO COLOR AQUÍ */
+    }
+
+    /* 3. Cambia el color del texto e iconos al pasar el mouse */
+    .hexagon-item:hover .title, 
+    .hexagon-item:hover .icon i {
+        color: #dac35f !important;
+    }
+</style>
+{% endblock %}
+
+
+{% block content_main %}
+    {% include "home/content.html" %}
+{% endblock %}
+
+{% block script %}
+
+{% endblock %}

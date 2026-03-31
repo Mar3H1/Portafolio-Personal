@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block titulo_web %}
+    Portafolio | Bienvenida
+{% endblock %}
+
+
+{% block titulo_pagina %}
+    Bienvenida
+{% endblock %}
+
+
+
+{% block location%}
+ <li class="breadcrumb-item active" aria-current="page">Bienvenida</li>
+{% endblock %}
+
+
+{% block content_main %}
+    {% include "bienvenida/content.html" %}
+{% endblock %}
+
+
+{% block css %}
+<style>
+
+preloader {
+    background-color: #222222 !important; /* Pon el color que quieras aquí */
+}
+</style>
+{% endblock %}
+
+{% block script %}
+<script>
+<script src="plugins/jquery-2.2.4.min.js"></script>
+<script src="plugins/bootstrap/bootstrap.min.js"></script>
+<script src="plugins/jquery.nicescroll.min.js"></script>
+<script src="plugins/isotope/isotope.pkgd.min.js"></script>
+<script src="plugins/slick/slick.min.js"></script>
+<script src="js/script.js"></script>
+</script>
+{% endblock %}
